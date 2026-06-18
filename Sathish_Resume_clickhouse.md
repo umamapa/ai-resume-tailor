@@ -29,11 +29,11 @@ Platform engineer with 19+ years of experience, specialising in PostgreSQL infra
 
 ### HSBC Bank — Canada
 
-#### Development Engineer — PostgreSQL DBaaS (PgMaker / PgaaS) &nbsp;&nbsp; *2022 — Present*
+#### Development Engineer — PostgreSQL DBaaS  &nbsp;&nbsp; *2022 — Present*
 
-Architect and technical lead for HSBC's internal PostgreSQL Database-as-a-Service platform (PgMaker/PgaaS), serving multiple global business lines. The guiding design principle is **developer experience first**: a developer provisions a database, connects to it, and writes application code — the platform handles everything else invisibly.
+Architect and technical lead for HSBC's internal PostgreSQL Database-as-a-Service platform, serving multiple global business lines. The guiding design principle is **developer experience first**: a developer provisions a database, connects to it, and writes application code — the platform handles everything else invisibly.
 
-- **Designed and built the PgMaker2 control plane** (2023 rewrite): identified the scaling ceiling of the existing platform, authored the business case, secured senior-stakeholder funding, and delivered the rewrite end-to-end — the platform now serves 1,001+ production databases across UK, US, and HK estates.
+- **Designed and built the DBaaS control plane** (2023 rewrite): identified the scaling ceiling of the existing platform, authored the business case, secured senior-stakeholder funding, and delivered the rewrite end-to-end — the platform now serves 1,001+ production databases across UK, US, and HK estates.
 - **Delivered fully hands-free database operations:** automated role-swap failover (primary ↔ standby switch with no noticeable downtime), automated minor-version PostgreSQL upgrades executed on weekdays without developer awareness, and automated OS upgrades (RHEL-9 via pg-up), JDK 25 and Node 24 modernisation — every lifecycle event runs end-to-end without manual intervention.
 - **Implemented dynamic credentials:** developers connect to their databases without ever knowing a password — credentials are issued dynamically via IDAM integration, rotated automatically, and never surface to application teams. Developers own business logic; the platform owns the database.
 - **Modernised backup/DR pipeline:** engineered the move to pgBackRest-on-S3 with retry-resilient restores, standby-on-pgBackRest, and automated S3 sizing — eliminating recurring manual operations across the fleet.
@@ -84,8 +84,8 @@ Architect and technical lead for HSBC's internal PostgreSQL Database-as-a-Servic
 ---
 
 ## EDUCATION
-
-**Bachelor of Engineering — Computer Science**
+**Master of Computer Applications**
+**Bachelor of Computer Science**
 
 ---
 
